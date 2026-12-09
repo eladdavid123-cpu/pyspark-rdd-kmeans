@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Spark & JVM runtime artifacts
+derby.log
+metastore_db/
+spark-warehouse/
+
+# Datasets & archives
+*.csv
+*.zip
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
