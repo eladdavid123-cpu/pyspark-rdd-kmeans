@@ -100,6 +100,3 @@ def kmeans(
             break
 
     return [tuple(round(coord, 5) for coord in centroid) for centroid in centroids]
-```[cite: 40, 41, 42, 43, 44]
-
-Would you like `README.md`, `requirements.txt`, and `.gitignore` for `pyspark-rdd-kmeans` next?
